@@ -1,0 +1,9 @@
+CREATE DATABASE sensordb;
+
+USE sensordb;
+
+CREATE TABLE temperature_logs (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    value DOUBLE,
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
